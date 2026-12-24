@@ -1,0 +1,95 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="chat_report" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="57e84b1b-e2b2-46b5-a29e-245c94a619d9">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="DataAdapter.jrdax"/>
+	<query language="SQL"><![CDATA[SELECT id, sender, type, content, timestamp AS time_sent FROM chat_messages
+]]></query>
+	<field name="id" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="chat_messages"/>
+	</field>
+	<field name="sender" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="sender"/>
+		<property name="com.jaspersoft.studio.field.label" value="sender"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="chat_messages"/>
+	</field>
+	<field name="type" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="type"/>
+		<property name="com.jaspersoft.studio.field.label" value="type"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="chat_messages"/>
+	</field>
+	<field name="content" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="content"/>
+		<property name="com.jaspersoft.studio.field.label" value="content"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="chat_messages"/>
+	</field>
+	<field name="time_sent" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="timestamp"/>
+		<property name="com.jaspersoft.studio.field.label" value="time_sent"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="chat_messages"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="0cb3aa41-074d-46fb-b25e-268029860de9" x="167" y="15" width="220" height="64" fontSize="19.0" hTextAlign="Center">
+			<property name="com.jaspersoft.studio.unit.width" value="pixel"/>
+			<text><![CDATA[ Live WebSocket Session Report]]></text>
+		</element>
+	</title>
+	<pageHeader splitType="Stretch"/>
+	<columnHeader height="105" splitType="Stretch">
+		<element kind="staticText" uuid="4b9a2f75-d5c8-491e-8864-5b040b13f994" x="0" y="60" width="100" height="30" fontSize="14.0">
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="055debb2-9030-40bf-89bb-2eb9e6dda462"/>
+			<text><![CDATA[id]]></text>
+		</element>
+		<element kind="staticText" uuid="f68e190b-6fb9-4303-9d90-247605ff5251" x="120" y="60" width="100" height="30" fontSize="14.0">
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7aae3b3e-b044-488c-b6b8-50a202b51430"/>
+			<text><![CDATA[sender]]></text>
+		</element>
+		<element kind="staticText" uuid="ace04843-ecdf-4d41-bfcd-c42b1484d42d" x="240" y="60" width="100" height="30" fontSize="14.0">
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f1c1b70f-254e-4f72-8397-b10bc8aa04e6"/>
+			<text><![CDATA[type]]></text>
+		</element>
+		<element kind="staticText" uuid="95775cb4-03a9-460d-89f9-6212eb28887d" x="360" y="60" width="100" height="30" fontSize="14.0">
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="100f6144-364b-4c37-b889-0c6fdb09dc42"/>
+			<text><![CDATA[content]]></text>
+		</element>
+		<element kind="staticText" uuid="3b77296f-de58-4016-991c-dcfa610fc3d4" x="475" y="60" width="100" height="30" fontSize="14.0">
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6fc9b8c5-3567-430d-9a06-790af15b04f8"/>
+			<text><![CDATA[time_sent]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="43" splitType="Stretch">
+			<element kind="textField" uuid="cf5c26b3-e29c-41cf-91f2-8750c2192d58" x="0" y="0" width="100" height="30" hTextAlign="Left">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="055debb2-9030-40bf-89bb-2eb9e6dda462"/>
+				<expression><![CDATA[$F{id}]]></expression>
+			</element>
+			<element kind="textField" uuid="fd3f98ed-183d-444b-aae4-bf2fc30a5131" x="120" y="0" width="100" height="30">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7aae3b3e-b044-488c-b6b8-50a202b51430"/>
+				<expression><![CDATA[$F{sender}]]></expression>
+			</element>
+			<element kind="textField" uuid="00f15345-d5d1-4656-97b7-b861f759f86f" x="240" y="0" width="100" height="30">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f1c1b70f-254e-4f72-8397-b10bc8aa04e6"/>
+				<expression><![CDATA[$F{type}]]></expression>
+			</element>
+			<element kind="textField" uuid="8675f04a-04b1-4a68-a9d8-20e9751ba2cd" x="360" y="0" width="100" height="30">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="100f6144-364b-4c37-b889-0c6fdb09dc42"/>
+				<expression><![CDATA[$F{content}]]></expression>
+			</element>
+			<element kind="textField" uuid="87eee974-4d95-404d-851f-054656b50390" x="475" y="0" width="100" height="30">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6fc9b8c5-3567-430d-9a06-790af15b04f8"/>
+				<expression><![CDATA[$F{time_sent}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="50" splitType="Stretch">
+		<element kind="textField" uuid="a5239323-9ed0-4719-b7a5-0a5b98c7337f" x="360" y="0" width="100" height="30" hTextAlign="Right">
+			<expression><![CDATA["Page " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="textField" uuid="31ee717f-e764-4939-a655-5eb9af76a930" x="460" y="0" width="100" height="30" evaluationTime="Report" hTextAlign="Left">
+			<expression><![CDATA[" of " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+	</pageFooter>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

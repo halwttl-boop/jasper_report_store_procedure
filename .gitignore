@@ -1,0 +1,21 @@
+﻿# React / Vite
+node_modules/
+dist/
+.env
+
+# Spring Boot / Maven / Gradle
+target/
+build/
+.mvn/
+*.jar
+*.war
+
+# Jaspersoft Studio compiled files
+*.jasper
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
